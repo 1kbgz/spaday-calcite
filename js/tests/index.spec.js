@@ -11,7 +11,7 @@ test("registers the complete Calcite catalog", async ({ page }) => {
       (tag) => !customElements.get(tag),
     ),
   }));
-  expect(result).toEqual({ count: 104, missing: [] });
+  expect(result).toEqual({ count: 105, missing: [] });
   expect(errors).toEqual([]);
 });
 
@@ -39,13 +39,16 @@ test("publishes the served Calcite version and shell palette", async ({
   await page.goto("/dist/index.html");
   await page.waitForFunction(() => !!globalThis.__spadayCalcite);
   expect(await page.evaluate(() => globalThis.__spadayCalcite.version)).toBe(
-    "5.1.2",
+    "5.2.2",
   );
-  expect(
-    await page.evaluate(() =>
-      getComputedStyle(document.documentElement)
-        .getPropertyValue("--spa-accent")
-        .trim(),
-    ),
-  ).toBe("#007ac2");
+  const colors = await page.evaluate(() => {
+    const sample = document.createElement("span");
+    sample.style.color = "var(--spa-accent)";
+    document.body.append(sample);
+    return ["light", "dark"].map((scheme) => {
+      sample.style.colorScheme = scheme;
+      return getComputedStyle(sample).color;
+    });
+  });
+  expect(colors).toEqual(["rgb(0, 122, 194)", "rgb(0, 154, 242)"]);
 });

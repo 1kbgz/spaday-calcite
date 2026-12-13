@@ -19,7 +19,7 @@ def test_generated_components_serialize():
 def test_catalog_covers_the_package():
     tags = {schema.tag for schema in package.catalog}
     assert {"calcite-button", "calcite-shell", "calcite-table", "calcite-tree"} <= tags
-    assert len(tags) == 104
+    assert len(tags) == 105
     assert CalciteButton.schema is not None
     assert "" in CalciteButton.schema.slots
 

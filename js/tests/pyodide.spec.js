@@ -45,7 +45,13 @@ test("renders every Python wrapper in the Pyodide gallery", async ({
   await page.goto("/dist/lite/?example=gallery");
   await waitForPython(page);
   await expect(page.locator(".hero h1")).toHaveText("Component gallery");
-  await expect(page.locator(".gallery-card")).toHaveCount(104);
+  await expect(page.locator(".gallery-card")).toHaveCount(105);
+  const text = page.locator(
+    ".component-preview[data-component='calcite-text'] calcite-text",
+  );
+  await expect(text).toBeVisible();
+  await expect(text).toHaveJSProperty("maxLines", 2);
+  await expect(text).toContainText("Elevation profiles");
 
   const audit = await page.locator(".gallery-card").evaluateAll((cards) => ({
     invisiblePreviews: cards
