@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@esri/calcite-components':
-        specifier: 5.1.2
-        version: 5.1.2
+        specifier: 5.2.2
+        version: 5.2.2
     devDependencies:
       '@playwright/test':
         specifier: ^1.65.1
@@ -45,9 +45,8 @@ importers:
 
 packages:
 
-  '@arcgis/lumina@5.1.23':
-    resolution: {integrity: sha512-d+ug1jUWWqDpELVMuxu3Mt9EzDYqvC2jXf/zK7n/0zz6DCjr0IAkR0FwUYe1rrpfVNDNLZvssW5Xtkm275dgbg==}
-    deprecated: This version is no longer supported. Upgrade to @latest
+  '@arcgis/lumina@5.2.13':
+    resolution: {integrity: sha512-doqXQfKRsH1Tha19lN6YjWt4/emdQ07M+FaNGiR0lsq3SPAV7v1YzfTJF2rsQTPSao1kAjaYncA85GkFUBAF9A==}
     peerDependencies:
       '@lit/context': ^1.1.6
       lit: ^3.3.0
@@ -55,9 +54,8 @@ packages:
       '@lit/context':
         optional: true
 
-  '@arcgis/toolkit@5.1.23':
-    resolution: {integrity: sha512-+bJ9LGCP2kJNZvOldjDk4MEcXjDEzqrktAvozSnaXQqrFEoY8EU+JDH3NoABy1U9a5rILtM2ubNXbuoXj6cwlw==}
-    deprecated: This version is no longer supported. Upgrade to @latest
+  '@arcgis/toolkit@5.2.13':
+    resolution: {integrity: sha512-q7rvmylYej1UKQbq2c50yvJTIf1QQ54suEg2hcYK2s0DlEaNye0IeFQnY2sSKpNYfF4IyRd8+6vZbUCCrlB6og==}
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -215,11 +213,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@esri/calcite-components@5.1.2':
-    resolution: {integrity: sha512-KdCk68T+UzVeAMA+kHW5UZ8msedBAH10k1J9Vkhqc8DtpJ0L/j2rw0ve9pbq1sW+hAAbhnTj+0OyP3R5bp1dEg==}
+  '@esri/calcite-components@5.2.2':
+    resolution: {integrity: sha512-iZ1TfSANa0JuKIpUBCPhXNQdmuIirLA+dkvWZdPJzc/Eb4bOIWd0N/wDSN9NMVRizosKiTi/EeTJ7ryCYb6LOQ==}
 
-  '@esri/calcite-ui-icons@4.5.0':
-    resolution: {integrity: sha512-MuXK8o5qefXXV/vdDucQUm8zno+9Q0KjadCX82gYX1VgHMLPp0x2+pbQzG3c0MDbRqkidhTqL/zwq/eVq282qg==}
+  '@esri/calcite-design-tokens@4.2.0':
+    resolution: {integrity: sha512-TEdT1ptJ54Fogxr5MjuGQg5YVIjJWzll8hTgz14aSCiDsR02zsLBMDZONzl2UFghwP8f1zAtlRp86rHNnfAHmg==}
+
+  '@esri/calcite-ui-icons@4.6.0':
+    resolution: {integrity: sha512-wZEzmmTuXcwLSqPZZlbZnR60BeCIGWLd2Lhlmp95MU8BC9maYZ8GIHJB2M/qI5DekAcEu+1IiQ5mTsn9v/ReDA==}
     hasBin: true
 
   '@floating-ui/core@1.8.0':
@@ -756,6 +757,10 @@ packages:
   corser@2.0.1:
     resolution: {integrity: sha512-utCYNzRSQIZNPIcGZdQc92UVJYAhtGAteCFg0yRaFm8f0P+CPtyGyHXJcGXnffjCybUCEx3FQ2G7U3/o9eIkVQ==}
     engines: {node: '>= 0.4.0'}
+
+  countries-and-timezones@3.11.0:
+    resolution: {integrity: sha512-amqnHZJyuaFol6Z9gmyDb/D5cS6OSZUMfT6Ovj2HMmEBykHfwfA6dih59rulQ2kWynW7XeCAOzJr60hWL64Anw==}
+    engines: {node: '>=8.x', npm: '>=5.x'}
 
   cpy@13.2.3:
     resolution: {integrity: sha512-N+jPR8ODTJIzAKmCtUglRSCQzMuDkB/saH1ZJfY1MDfXYMZbfsuih3GhpUEYeuTCDQLBr4GvKyHDwV0Y2Sd0gQ==}
@@ -1550,9 +1555,25 @@ packages:
   tabbable@6.5.0:
     resolution: {integrity: sha512-wieBHXygIm7OyQOu5hQlkk62/WyCFYGlWg7L6/ZCUZwx0o398Zkn4pVmMyfYhfMG8kGrj/Krt8eIk6UKC6VzwA==}
 
-  timezone-groups@0.10.4:
-    resolution: {integrity: sha512-AnkJYrbb7uPkDCEqGeVJiawZNiwVlSkkeX4jZg1gTEguClhyX+/Ezn07KB6DT29tG3UN418ldmS/W6KqGOTDjg==}
-    engines: {node: '>=18.12.0'}
+  timezone-groups@1.0.1:
+    resolution: {integrity: sha512-HKkJTup0GzYQfP5+dFv1GEhxgG/TMTzGHzbNs/jYJFDQRvD/xPdtVhTzkLXkkB9p0dVTWzJxw6EZTTSidi392g==}
+    peerDependencies:
+      date-fns: ^4.0.0
+      date-fns-tz: ^3.0.0
+      dayjs: ^1.11.0
+      luxon: ^3.0.0
+      moment-timezone: ^0.6.0
+    peerDependenciesMeta:
+      date-fns:
+        optional: true
+      date-fns-tz:
+        optional: true
+      dayjs:
+        optional: true
+      luxon:
+        optional: true
+      moment-timezone:
+        optional: true
 
   tinypool@2.2.0:
     resolution: {integrity: sha512-jBrmx4lYmaC9k/mgPbylxs7kBUxHtD8256up+HjLaDFfXScKJQyil+SWXSvhAtT7XHo+yTVlpB81PGmHP8oLSQ==}
@@ -1642,14 +1663,14 @@ packages:
 
 snapshots:
 
-  '@arcgis/lumina@5.1.23(lit@3.3.3)':
+  '@arcgis/lumina@5.2.13(lit@3.3.3)':
     dependencies:
-      '@arcgis/toolkit': 5.1.23
+      '@arcgis/toolkit': 5.2.13
       csstype: 3.2.3
       lit: 3.3.3
       tslib: 2.8.1
 
-  '@arcgis/toolkit@5.1.23':
+  '@arcgis/toolkit@5.2.13':
     dependencies:
       tslib: 2.8.1
 
@@ -1731,13 +1752,15 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@esri/calcite-components@5.1.2':
+  '@esri/calcite-components@5.2.2':
     dependencies:
-      '@arcgis/lumina': 5.1.23(lit@3.3.3)
-      '@arcgis/toolkit': 5.1.23
-      '@esri/calcite-ui-icons': 4.5.0
+      '@arcgis/lumina': 5.2.13(lit@3.3.3)
+      '@arcgis/toolkit': 5.2.13
+      '@esri/calcite-design-tokens': 4.2.0
+      '@esri/calcite-ui-icons': 4.6.0
       '@floating-ui/dom': 1.8.0
       '@floating-ui/utils': 0.2.12
+      '@interactjs/types': 1.10.28
       '@types/sortablejs': 1.15.9
       color: 5.0.3
       composed-offset-position: 0.0.6(@floating-ui/utils@0.2.12)
@@ -1746,12 +1769,20 @@ snapshots:
       interactjs: 1.10.28
       lit: 3.3.3
       sortablejs: 1.15.7
-      timezone-groups: 0.10.4
+      tabbable: 6.5.0
+      timezone-groups: 1.0.1
       type-fest: 4.41.0
     transitivePeerDependencies:
       - '@lit/context'
+      - date-fns
+      - date-fns-tz
+      - dayjs
+      - luxon
+      - moment-timezone
 
-  '@esri/calcite-ui-icons@4.5.0': {}
+  '@esri/calcite-design-tokens@4.2.0': {}
+
+  '@esri/calcite-ui-icons@4.6.0': {}
 
   '@floating-ui/core@1.8.0':
     dependencies:
@@ -2106,6 +2137,8 @@ snapshots:
       p-event: 6.0.1
 
   corser@2.0.1: {}
+
+  countries-and-timezones@3.11.0: {}
 
   cpy@13.2.3:
     dependencies:
@@ -3058,7 +3091,9 @@ snapshots:
 
   tabbable@6.5.0: {}
 
-  timezone-groups@0.10.4: {}
+  timezone-groups@1.0.1:
+    dependencies:
+      countries-and-timezones: 3.11.0
 
   tinypool@2.2.0: {}
 
