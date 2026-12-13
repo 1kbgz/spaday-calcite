@@ -71,6 +71,8 @@ def _component(name: str):
         }.get(name, {})
     )
     component = cls(**kwargs)
+    if name == "CalciteText":
+        return calcite.CalciteText("Elevation profiles show how the terrain changes along a trail, from the valley floor to the summit.", max_lines=2)
     if name == "CalciteTree":
         return component.child(
             calcite.CalciteTreeItem("Transportation", expanded=True).child_in("children", calcite.CalciteTreeItem("Roads", selected=True)),
@@ -197,7 +199,7 @@ catalog = element(
 )
 
 page = App(
-    Nav(element("strong", "spaday · Calcite"), calcite.CalciteChip("104 Python wrappers", kind="brand")),
+    Nav(element("strong", "spaday · Calcite"), calcite.CalciteChip(f"{len(COMPONENT_NAMES)} Python wrappers", kind="brand")),
     Body(
         Main(
             element(

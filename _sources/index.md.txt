@@ -51,7 +51,7 @@ Use `design="native"` with `serve` to opt out, or set a control's Calcite-specif
 
 ## Catalog coverage
 
-Wrappers are generated from the Custom Elements Manifest published with `@esri/calcite-components` 5.1.2. The catalog covers its 104 public, declaratively usable elements. The upstream manifest also exposes `calcite-date-picker-day` and `calcite-date-picker-month`; these are undocumented private calendar renderers that require internal controller context and cannot be authored as standalone custom elements, so they are deliberately excluded.
+Wrappers are generated from the Custom Elements Manifest published with `@esri/calcite-components` 5.2.2. The catalog covers its 105 public, declaratively usable elements. The upstream manifest also exposes `calcite-date-picker-day` and `calcite-date-picker-month`; these are undocumented private calendar renderers that require internal controller context and cannot be authored as standalone custom elements, so they are deliberately excluded.
 
 Coverage is enforced at two layers:
 
