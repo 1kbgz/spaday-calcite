@@ -13,7 +13,7 @@ authors = [
 description = "Calcite Design System for spaday"
 readme = "README.md"
 license = { text = "Apache-2.0" }
-version = "0.3.0"
+version = "0.3.1"
 requires-python = ">=3.11"
 keywords = ["spaday", "Calcite Design System", "Esri", "ArcGIS", "web components"]
 
@@ -71,7 +71,7 @@ Repository = "https://github.com/1kbgz/spaday-calcite"
 Homepage = "https://github.com/1kbgz/spaday-calcite"
 
 [tool.bumpversion]
-current_version = "0.3.0"
+current_version = "0.3.1"
 commit = true
 tag = true
 commit_args = "-s"
